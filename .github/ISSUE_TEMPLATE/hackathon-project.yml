@@ -1,0 +1,34 @@
+name: 2026 해커톤 결과물 저장소 등록
+description: 팀명과 공개 GitHub 저장소 주소를 등록합니다.
+title: "[2026 해커톤 저장소] 팀명"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        팀 대표가 팀당 한 번 등록해 주세요. 제출 후 참가팀 목록에서 새로고침하면 등록 내용이 표시됩니다.
+        아래에는 팀명과 공개 프로젝트 정보만 입력해 주세요. 성명·학번·학과·연락처·신청서는 입력하지 마세요.
+        https://dju-swcu.github.io/contests-hackathons/?year=2026&event=2026-ai-oss-hackathon#projects
+  - type: input
+    id: team_name
+    attributes:
+      label: 팀명
+      description: 참가신청서에 적은 팀명을 입력해 주세요.
+      placeholder: 팀명
+    validations:
+      required: true
+  - type: input
+    id: repository_url
+    attributes:
+      label: GitHub 저장소 주소
+      description: 로그아웃 상태에서도 열 수 있는 공개 저장소의 주소를 입력해 주세요.
+      placeholder: https://github.com/소유자/저장소
+    validations:
+      required: true
+  - type: textarea
+    id: project_summary
+    attributes:
+      label: 프로젝트 소개
+      description: 해결하는 문제와 주요 기능을 1~2문장으로 소개해 주세요.
+      placeholder: 프로젝트의 핵심 내용을 간단히 적어 주세요.
+    validations:
+      required: false
