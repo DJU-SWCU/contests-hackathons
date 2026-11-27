@@ -4,6 +4,10 @@
 
 **[참가 안내 페이지](https://dju-swcu.github.io/contests-hackathons/?year=2026#event-2026-ai-oss-hackathon)** · [팀 결과물 제출 안내](SUBMISSION.md) · [담당자 자료 관리](MAINTAINING.md)
 
+**[팀 결과물 저장소 등록](https://github.com/DJU-SWCU/contests-hackathons/issues/new?template=hackathon-project.yml)** · **[등록된 참가팀·결과물 보기](https://dju-swcu.github.io/contests-hackathons/?year=2026&event=2026-ai-oss-hackathon#projects)**
+
+팀 대표가 GitHub에 로그인한 뒤 팀명과 공개 저장소 주소를 등록해 주세요. 프로젝트 소개도 입력할 수 있습니다. 제출 후 참가팀 목록을 새로고침하면 등록 내용이 표시됩니다.
+
 ## 2026 DJU OSS·AI 해커톤 경진대회
 
 | 항목 | 안내 |
@@ -22,6 +26,6 @@
 
 | 연도 | 행사 | 공개 작품 |
 | --- | --- | --- |
-| 2026 | [2026 DJU OSS·AI 해커톤 경진대회](https://dju-swcu.github.io/contests-hackathons/?year=2026#event-2026-ai-oss-hackathon) | [작품 목록](https://dju-swcu.github.io/contests-hackathons/?year=2026#projects) · 등록 전 |
+| 2026 | [2026 DJU OSS·AI 해커톤 경진대회](https://dju-swcu.github.io/contests-hackathons/?year=2026#event-2026-ai-oss-hackathon) | [등록된 참가팀·작품 목록](https://dju-swcu.github.io/contests-hackathons/?year=2026&event=2026-ai-oss-hackathon#projects) |
 
-팀별 공개 저장소에 계획서, 코드, 최종 결과보고서, 발표 자료와 시연을 정리합니다. 사업단 담당자가 공개 가능한 작품과 링크를 확인한 후 행사별 목록에 등록합니다. [팀 결과물 제출 안내](SUBMISSION.md) · [카탈로그 관리](MAINTAINING.md)
+팀별 공개 저장소에 계획서, 코드, 최종 결과보고서, 발표 자료와 시연을 정리합니다. 등록된 팀 저장소와 담당자가 보완한 공개 성과를 행사별 목록에서 확인할 수 있습니다. [팀 결과물 제출 안내](SUBMISSION.md) · [목록 관리](MAINTAINING.md)

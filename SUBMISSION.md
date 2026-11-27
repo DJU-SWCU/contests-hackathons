@@ -1,6 +1,15 @@
 # 2026 DJU OSS·AI 해커톤 팀 결과물 제출
 
-최종 산출물 제출은 2일차인 **11월 28일(토) 08:00~09:00** 일정에 진행합니다. 팀별 GitHub 공개 저장소 주소를 준비해 현장에서 안내하는 제출 방법에 따라 전달해 주세요.
+팀 대표가 아래 양식으로 **팀명과 공개 GitHub 저장소 주소**를 등록해 주세요. GitHub 로그인이 필요하며, 프로젝트 소개는 선택해서 작성할 수 있습니다.
+
+**[팀 결과물 저장소 등록하기](https://github.com/DJU-SWCU/contests-hackathons/issues/new?template=hackathon-project.yml)** · **[참가팀·결과물 목록](https://dju-swcu.github.io/contests-hackathons/?year=2026&event=2026-ai-oss-hackathon#projects)**
+
+1. 참가신청서에 적은 팀명과 `https://github.com/소유자/저장소` 형식의 공개 저장소 주소를 입력합니다.
+2. 등록 양식을 제출합니다. 팀당 한 번 등록하면 됩니다.
+3. 참가팀 목록에서 **목록 새로고침**을 누르거나 페이지를 새로고침합니다. 팀명·소개와 저장소 미리보기가 표시되며, 썸네일이나 팀명을 누르면 저장소로 이동합니다.
+4. 내용을 수정할 때는 카드의 **등록 정보·수정**에서 본인이 등록한 GitHub Issue를 편집합니다.
+
+최종 산출물 제출은 2일차인 **11월 28일(토) 08:00~09:00** 일정에 진행합니다. 저장소에 계획서·코드·최종 보고서·발표·시연 자료를 정리해 주세요.
 
 ## 팀 저장소에 담을 자료
 
@@ -28,4 +37,4 @@
 
 신청서 작성본, 참가자 명단·학번·학과·연락처, 비밀번호와 API 키는 공개 저장소에 포함하지 마세요. 결과물 링크는 로그아웃 상태에서 열리는지 확인해 주세요.
 
-사업단 담당자가 공개할 작품의 자료와 링크를 검토한 후 [연도별 공개 작품 목록](https://dju-swcu.github.io/contests-hackathons/?year=2026#projects)에 등록합니다. 참가신청과 행사 일정은 [행사 안내](https://dju-swcu.github.io/contests-hackathons/?year=2026#event-2026-ai-oss-hackathon)에서 확인할 수 있습니다.
+등록한 팀 정보는 [참가팀·결과물 목록](https://dju-swcu.github.io/contests-hackathons/?year=2026&event=2026-ai-oss-hackathon#projects)에 반영됩니다. GitHub 조회 오류가 표시되면 잠시 후 **목록 새로고침**을 눌러 주세요. 참가신청과 행사 일정은 [행사 안내](https://dju-swcu.github.io/contests-hackathons/?year=2026#event-2026-ai-oss-hackathon)에서 확인할 수 있습니다.

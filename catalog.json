@@ -6,7 +6,7 @@
       "id": "2026-ai-oss-hackathon",
       "year": 2026,
       "title": "2026 DJU OSS·AI 해커톤 경진대회",
-      "status": "참가 안내",
+      "status": "결과물 등록",
       "summary": "AI와 오픈소스를 활용해 문제를 해결하고, 프로젝트 결과물을 GitHub 공개 저장소로 공유하는 해커톤입니다.",
       "date": "2026.11.27.(금) ~ 11.28.(토) · 무박 2일",
       "venue": "30주년기념관 교양관 5층 하나컨벤션",
@@ -23,7 +23,9 @@
       "scheduleNote": "팀장과 팀원이 신청서에 서명한 뒤 팀 대표가 작성본을 이메일에 첨부해 제출합니다. 문의 042-280-4624",
       "audience": "대전대학교 전체 재학생 · 팀당 3~5명(팀장 포함)",
       "applicationEmail": "swdju@dju.kr",
-      "posterFile": "poster-2026.png"
+      "posterFile": "poster-2026.png",
+      "registrationUrl": "https://github.com/DJU-SWCU/contests-hackathons/issues/new?template=hackathon-project.yml",
+      "registrationIssuePrefix": "[2026 해커톤 저장소]"
     }
   ],
   "projects": []
